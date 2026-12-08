@@ -73,26 +73,54 @@ different projects without mixing anything.
 
 ## Installation
 
-### From npm
+### Recommended: from npm
 
-```sh
-opencode plugin add opencode-session-groups
+Add `"opencode-session-groups"` to the `plugins` array of your global
+`opencode.jsonc`:
+
+```jsonc
+{
+  "plugins": ["opencode-session-groups"]
+}
 ```
 
-### From git
+As an alternative, the CLI can register the package for you (the exact syntax may
+vary between OpenCode versions — in newer builds there is no `add` subcommand):
 
 ```sh
-opencode plugin add git+https://github.com/NivaldoSilveira/opencode-session-groups.git
+opencode plugin -g opencode-session-groups
 ```
 
-Pinning a tag or commit is recommended:
+### Local folder (development / testing)
+
+Clone the repository, install the dependencies and build:
 
 ```sh
-opencode plugin add git+https://github.com/NivaldoSilveira/opencode-session-groups.git#v0.1.0
+git clone https://github.com/NivaldoSilveira/opencode-session-groups.git
+cd opencode-session-groups
+bun install
+bun run build
 ```
 
-`dist/` is committed on purpose: the GUI bundle ships with the repository so the
-git installation works without a build step on your machine.
+Then point a folder inside `~/.config/opencode/plugins/` at the clone. On
+Windows, a junction:
+
+```powershell
+New-Item -ItemType Junction -Path "$HOME\.config\opencode\plugins\opencode-session-groups" -Target "<path to the clone>"
+```
+
+On Linux and macOS, a symbolic link:
+
+```sh
+ln -s "<path to the clone>" ~/.config/opencode/plugins/opencode-session-groups
+```
+
+`dist/` is committed on purpose: the GUI bundle ships with the repository, so the
+clone already works before `bun run build` — rebuilding only refreshes the
+bundle.
+
+> Installing from a git spec (`github:...` or `git+https://...`) did not work on
+> OpenCode Desktop 1.19.6 (Windows); use npm or a local folder instead.
 
 ## Configuration
 

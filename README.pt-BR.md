@@ -36,18 +36,55 @@ dois projetos sem misturar nada.
 
 ## Instalação
 
-```sh
-opencode plugin add opencode-session-groups
+### Recomendado: pelo npm
+
+Adicione `"opencode-session-groups"` ao array `plugins` do seu `opencode.jsonc`
+global:
+
+```jsonc
+{
+  "plugins": ["opencode-session-groups"]
+}
 ```
 
-Via git:
+Como alternativa, o CLI pode registrar o pacote por você (a sintaxe exata pode
+variar entre versões do OpenCode — nas versões mais novas não existe o
+subcomando `add`):
 
 ```sh
-opencode plugin add git+https://github.com/NivaldoSilveira/opencode-session-groups.git#v0.1.0
+opencode plugin -g opencode-session-groups
+```
+
+### Pasta local (desenvolvimento / teste)
+
+Clone o repositório, instale as dependências e faça o build:
+
+```sh
+git clone https://github.com/NivaldoSilveira/opencode-session-groups.git
+cd opencode-session-groups
+bun install
+bun run build
+```
+
+Depois aponte uma pasta dentro de `~/.config/opencode/plugins/` para o clone. No
+Windows, um junction:
+
+```powershell
+New-Item -ItemType Junction -Path "$HOME\.config\opencode\plugins\opencode-session-groups" -Target "<caminho do clone>"
+```
+
+No Linux e no macOS, um link simbólico:
+
+```sh
+ln -s "<caminho do clone>" ~/.config/opencode/plugins/opencode-session-groups
 ```
 
 A pasta `dist/` é versionada de propósito: o bundle da GUI acompanha o
-repositório, então a instalação via git funciona sem build na sua máquina.
+repositório, então o clone já funciona antes do `bun run build` — o build apenas
+regenera o bundle.
+
+> A instalação por spec git (`github:...` ou `git+https://...`) não funcionou no
+> OpenCode Desktop 1.19.6 (Windows); use npm ou a pasta local.
 
 ## Configuração
 
