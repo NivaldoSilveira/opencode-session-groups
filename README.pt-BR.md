@@ -134,6 +134,22 @@ As opções vão no entry do plugin em `opencode.jsonc`, no formato objeto com
 | Mover sessão atual para grupo… | — | Lista só os grupos do projeto da sessão aberta. |
 | Editar tags da sessão atual… | — | Abre o diálogo de tags com sugestões do projeto. |
 
+## Capturas de tela
+
+As capturas mostram a interface em inglês; em português do Brasil os textos aparecem traduzidos.
+
+<img src="https://raw.githubusercontent.com/NivaldoSilveira/opencode-session-groups/main/docs/dialog.png" width="720" alt="Diálogo Organizar sessões: projetos, grupos, cores e tags">
+
+<img src="https://raw.githubusercontent.com/NivaldoSilveira/opencode-session-groups/main/docs/side-panel.png" width="360" alt="Aba fixada no painel lateral com a mesma lista">
+
+<img src="https://raw.githubusercontent.com/NivaldoSilveira/opencode-session-groups/main/docs/new-group.png" alt="Formulário de novo grupo: nome, cor e descrição">
+
+<img src="https://raw.githubusercontent.com/NivaldoSilveira/opencode-session-groups/main/docs/edit-tags.png" alt="Editor de tags com sugestões do mesmo projeto">
+
+<img src="https://raw.githubusercontent.com/NivaldoSilveira/opencode-session-groups/main/docs/titlebar-window.png" width="520" alt="Botões da barra de título">
+
+<img src="https://raw.githubusercontent.com/NivaldoSilveira/opencode-session-groups/main/docs/titlebar-tab.png" width="520" alt="Botões da barra de título">
+
 ## Limitações
 
 - A API de GUI é **experimental** e pode mudar entre versões do OpenCode; o

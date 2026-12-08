@@ -217,7 +217,17 @@ The default shortcut can be changed in **Settings → Shortcuts**.
 
 ## Screenshots
 
-<!-- add screenshots -->
+<img src="https://raw.githubusercontent.com/NivaldoSilveira/opencode-session-groups/main/docs/dialog.png" width="720" alt="Organize sessions dialog: projects, groups, colors and tags">
+
+<img src="https://raw.githubusercontent.com/NivaldoSilveira/opencode-session-groups/main/docs/side-panel.png" width="360" alt="Pinned side-panel tab with the same list">
+
+<img src="https://raw.githubusercontent.com/NivaldoSilveira/opencode-session-groups/main/docs/new-group.png" alt="New group form: name, color and description">
+
+<img src="https://raw.githubusercontent.com/NivaldoSilveira/opencode-session-groups/main/docs/edit-tags.png" alt="Tag editor with suggestions from the same project">
+
+<img src="https://raw.githubusercontent.com/NivaldoSilveira/opencode-session-groups/main/docs/titlebar-window.png" width="520" alt="Titlebar buttons">
+
+<img src="https://raw.githubusercontent.com/NivaldoSilveira/opencode-session-groups/main/docs/titlebar-tab.png" width="520" alt="Titlebar buttons">
 
 ## Limitations
 
