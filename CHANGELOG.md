@@ -5,6 +5,16 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.1.1] - 2026-12-08
+
+### Documentation
+
+- State clearly that the plugin must be listed in the **global** `opencode.jsonc`:
+  a project-level `opencode.json` loads only the server part, without the GUI.
+- Mention that OpenCode Desktop may need to be reopened once or twice after the
+  entry is added.
+- Screenshots now appear in the package README on npm.
+
 ## [0.1.0] - 2026-12-07
 
 ### Added

@@ -47,6 +47,12 @@ global:
 }
 ```
 
+> **Precisa ser o config global.** Os botões e a aba lateral fazem parte da
+> interface, e o OpenCode Desktop só carrega a interface de um plugin a partir do
+> `~/.config/opencode/opencode.jsonc` global. Declarar o plugin no `opencode.json`
+> de um projeto carrega só a parte servidor, e nenhum ícone aparece. Depois de
+> editar o arquivo, feche e abra o OpenCode Desktop (uma vez, às vezes duas).
+
 Como alternativa, o CLI pode registrar o pacote por você (a sintaxe exata pode
 variar entre versões do OpenCode — nas versões mais novas não existe o
 subcomando `add`):

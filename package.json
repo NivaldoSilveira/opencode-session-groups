@@ -1,6 +1,6 @@
 {
   "name": "opencode-session-groups",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Organize OpenCode Desktop sessions into per-project groups with colors, descriptions and tags",
   "type": "module",
   "license": "MIT",

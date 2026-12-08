@@ -84,6 +84,12 @@ Add `"opencode-session-groups"` to the `plugins` array of your global
 }
 ```
 
+> **It must be the global config.** The buttons and the side tab are part of the
+> GUI, and OpenCode Desktop only loads a plugin's GUI from the global
+> `~/.config/opencode/opencode.jsonc`. Declaring the plugin in a project's
+> `opencode.json` loads only the server part, so no icons appear. After editing
+> the file, close and reopen OpenCode Desktop (once, sometimes twice).
+
 As an alternative, the CLI can register the package for you (the exact syntax may
 vary between OpenCode versions — in newer builds there is no `add` subcommand):
 
