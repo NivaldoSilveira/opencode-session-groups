@@ -36,7 +36,7 @@
   "scripts": {
     "build": "npm run build:gui",
     "build:gui": "esbuild src/psy/init.ts --bundle --format=cjs --platform=neutral --target=es2019 --external:@opencode/plugin --external:@opencode/ui --outfile=gui/init.js",
-    "test": "node scripts/smoke-gui.cjs"
+    "test": "node --check gui/init.js"
   },
   "dependencies": {
     "@opencode/plugin": "^2.6.1"

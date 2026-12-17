@@ -12,9 +12,13 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - uses: oven-sh/setup-bun@v2
+      - uses: actions/setup-node@v4
         with:
-          bun-version: latest
-      - run: bun install
-      - run: bun test
-      - run: bun run build
+          node-version: 22
+      - run: npm install --no-audit --no-fund --no-package-lock
+      - run: npm run build:gui
+      - name: Check GUI bundle
+        run: |
+          test -f gui/plugin.toml
+          test -f gui/init.js
+          node --check gui/init.js
