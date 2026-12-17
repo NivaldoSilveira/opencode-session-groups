@@ -1,0 +1,14 @@
+id = "opencode-session-groups"
+name = "Session Groups"
+version = "0.2.0"
+contract = "1.21"
+description = "Organize OpenCode Desktop sessions into per-project groups with colors, descriptions and tags."
+entry = "init.js"
+capabilities = ["server-write"]
+license = "MIT"
+authors = ["Nivaldo Silveira"]
+homepage = "https://github.com/NivaldoSilveira/opencode-session-groups"
+
+[[stores]]
+name = "groups"
+scope = "global"

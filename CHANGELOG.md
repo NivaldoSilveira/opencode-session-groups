@@ -5,6 +5,26 @@ All notable changes to this project are documented in this file.
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and
 this project adheres to [Semantic Versioning](https://semver.org/).
 
+## [0.2.0] - 2026-12-17
+
+### Changed
+
+- **Breaking:** requires OpenCode Desktop **2.6.x or newer**. The GUI was rebuilt
+  on the new `plugin.toml` format (`gui/plugin.toml` + `gui/init.js`), because 2.6
+  dropped support for the legacy `.cjs` GUI bundle. It does not load on 2.5.
+- OpenCode 2.5 users should stay on `0.1.1`.
+- The plugin now declares the `server-write` capability to save groups and tags.
+- Organizer dialog redesigned: sortable title/created/updated header, search,
+  fixed **Close** button, indented sessions, small tag chips and a tags editor with
+  suggestions from the same project.
+- Reading the current metadata no longer depends on a fresh `GET` of the session,
+  which could return stale data right after a write and make a new tag replace the
+  previous one.
+
+### Removed
+
+- The legacy `dist/gui-experimental.cjs` bundle (kept in the `0.1.x` line).
+
 ## [0.1.1] - 2026-12-08
 
 ### Documentation
